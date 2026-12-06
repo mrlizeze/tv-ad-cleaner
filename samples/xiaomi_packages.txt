@@ -1,0 +1,14 @@
+package:com.miui.systemAdSolution
+package:com.mitv.tvad
+package:com.xiaomi.mitv.advertise
+package:com.miui.tv.analytics
+package:com.xiaomi.mitv.tvpush
+package:com.duokan.videodaily
+package:com.mitv.tvhome
+package:com.mitv.tvhome.michannel
+package:com.xiaomi.mitv.settings
+package:com.xiaomi.mitv.tvmanager
+package:com.xiaomi.mitv.updateservice
+package:com.google.android.tvrecommendations
+package:com.tencent.qqmusictv
+package:com.example.unknownad

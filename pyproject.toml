@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tv-ad-cleaner"
+version = "0.1.0"
+description = "Safely disable ads and bloatware on Chinese Android TVs over ADB, with backup, batch verification and one-command restore."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+tv-ad-cleaner = "tv_ad_cleaner.cli:main"
+
+[tool.setuptools]
+packages = ["tv_ad_cleaner"]
+
+[tool.setuptools.package-data]
+tv_ad_cleaner = ["profiles/*.json"]
